@@ -1,0 +1,50 @@
+.every{
+    color: black;
+}
+.digital{
+    color:#0796D6;
+    text-align: center;
+
+}
+.vision{
+      color:#0796D6;
+    text-align: center;
+}
+.mission{
+    color:#0796D6;
+    text-align: center;
+}
+p{
+    font-size: large;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     */
+     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.box{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.first{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background-color: #0796D6;
+    color: white;
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background-color: #0796D6;
+    color: white;
+}
+
+.third{
+       display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background-color: #0796D6;
+    color: white;
+}

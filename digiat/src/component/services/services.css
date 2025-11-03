@@ -1,0 +1,130 @@
+.con2{
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+
+}
+.con3{
+    display: flex;
+    flex-direction: column;
+    margin-right:100px ;
+}
+.btn2{
+    border-radius: 50px;
+    font-size: small;
+    padding: 1px;
+    width: 150px;
+    height: 30px;
+    background-color: #0796D6;
+    color: white;
+    position: relative;
+    left: 1300px;
+    bottom: 100px;
+}
+.h01{
+    color: black;
+    text-align: center;
+}
+.card1{
+    width: 250px;
+    height: 300px;
+    border-top: 6px solid #0796D6;
+    border-bottom: 6px solid #0796D6;
+    background-color: #FFFFFF;
+    color: black;
+    border-radius: 10px;
+    text-align: center ;
+    padding: 5px;
+    box-shadow: -5px 5px  20px #0796D6;
+
+}
+.card2{
+    width: 250px;
+    height: 300px;
+    border-top: 6px solid #0796D6;
+    border-bottom: 6px solid #0796D6;
+    background-color: #FFFFFF;
+    color: black;
+    border-radius: 10px;
+    text-align: center ;
+    padding: 5px;
+    box-shadow: -5px 5px  20px #0796D6;
+
+}
+.card3{
+    width: 250px;
+    height: 300px;
+    border-top: 6px solid #0796D6;
+    border-bottom: 6px solid #0796D6;
+    background-color: #FFFFFF;
+    color: black;
+    border-radius: 10px;
+    text-align: center ;
+    padding: 5px;
+    box-shadow: -5px 5px  20px #0796D6;
+
+}
+.card4{
+   width: 250px;
+    height: 300px;
+    border-top: 6px solid #0796D6;
+    border-bottom: 6px solid #0796D6;
+    background-color: #FFFFFF;
+    color: black;
+    border-radius: 10px;
+    text-align: center ;
+    padding: 5px; 
+    box-shadow: -5px 5px  20px #0796D6;
+
+}
+.card5{
+    width: 250px;
+    height: 300px;
+    border-top: 6px solid #0796D6;
+    border-bottom: 6px solid #0796D6;
+    background-color: #FFFFFF;
+    color: black;
+    border-radius: 10px;
+    text-align: center ;
+    padding: 5px;
+    box-shadow: -5px 5px  20px #0796D6;
+}
+.cardcon1{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+}
+span{
+    color: #0796D6;
+}
+.cardcon2{
+  display: flex;
+    gap: 100px;
+    justify-content: center;
+    margin-top: 30px;  
+}
+.industry{
+    justify-content: center;
+    color: black;
+}
+.scard1{
+    display: flex;
+    justify-content: space-evenly;
+    /* gap: 60px; */
+}
+.h001{
+color: black;
+text-align: center;
+margin-top: 20px;
+}
+p{
+    color: black;
+    text-align: center;
+}
+h3{
+    color: black;
+    text-align: center;
+}
+.con2{
+    background-color:'#F7F7F7';
+}

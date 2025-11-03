@@ -1,0 +1,210 @@
+.con01{
+    display: flex;
+    justify-content: space-evenly;
+}
+.revive{
+    width: 500px;
+}
+
+.project{
+    color: black;
+    font-size: xx-large;
+    margin-top: 10px;
+
+}
+.industry{
+    color:#0796D6;
+}
+.witch{
+    width: 500px;
+
+}
+.kingz{
+    width: 500px;
+
+}
+.unifresh{
+    width: 500px;
+
+}
+.react{
+    width: 1000px;
+}
+.aw{
+    width: 1000px;
+    margin-left: 40px;
+    
+}
+.domain{
+    background-color: #2A363F;
+    color: white;
+    width: 400px;
+    height: 100px;
+    text-align: center;
+    font-size: x-large;
+}
+.website{
+    background-color: #0796D6 ;
+    color: white;
+      width: 400px;
+    height: 100px;
+    text-align: center;
+    font-size: x-large;
+
+}
+.customer{
+    background-color: #F5F5F5;
+    color: black;
+      width: 400px;
+    height: 100px;
+    text-align: center;
+    font-size: x-large;
+}
+
+
+.table{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #0796D6;
+    color: white;
+}
+.all{
+    color: white;
+    background-color: #0796D6;
+}
+.all1{
+    color: black;
+    background-color: #0796D6;
+
+}
+.all:hover{
+    color: black;
+}
+.button{
+    border-radius: 50px;
+    border: 1px solid white;
+    color: white;
+    background-color: #0796D6;
+}
+.button1{
+    /* display: flex; */
+    /* gap: 10px; */
+    border-radius: 50px;
+    border: 1px solid white;
+    color: white;
+    background-color: #0796D6;
+    margin-top: 20px;
+    /* flex-direction: row; */
+}
+.USA{
+    border-radius: 50px;
+    width: 50px;
+    height: 50PX;
+    background-color: #0796D6;
+    margin-top: 20px;
+position: relative;
+    left: 115px;
+
+}
+.us{
+    background-color: #0796D6;
+}
+.pp{
+    background-color: #0796D6;
+    color: white;
+    /* margin-right:100px ; */
+ 
+}
+.UK{
+   border-radius: 50px;
+    width: 50px;
+    height: 50PX;
+    background-color: #0796D6; 
+    margin-top: 10px;
+    position: relative;
+    left: 115px;
+
+}
+.ukk{
+    
+    background-color: #0796D6;
+    
+}
+.cana{
+    background-color: #0796D6;
+
+}
+.CANADA{
+      border-radius: 50px;
+    width: 50px;
+    height: 50PX;
+    background-color: #0796D6; 
+    margin-top: 20px;
+    position: relative;
+    left: 115px;
+
+
+}
+.flag{
+    display: flex;
+    justify-content: space-between;
+    background-color: #0796D6;
+}
+.copyright{
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: #0796D6;
+    margin-top: 2px;
+}
+.feel{
+    color: black;
+    text-align: center;
+    margin-top: 10px;
+}
+.map{
+    width: 600px;
+}
+.form{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 5px;
+
+}
+label{
+    color: #0796D6;
+    /* text-align: center; */
+    margin-left: 30px;
+    position: relative;
+    top: 40px;
+}
+input{
+    border: none;
+    margin-left: 30px;
+     position: relative;
+    top: 40px;
+
+}
+::placeholder{
+    border-bottom: 3px solid black;
+}
+.form1{
+    border-bottom: 4px solid #0796D6;
+    border-top: 4px solid #0796D6;
+    box-shadow: 5px 5px 12px #0796D6;
+    border-radius: 10px;
+    width: 400px;
+    height: 400px;
+}
+.contact{
+    display: flex;
+    gap: 50px;
+}
+.submit{
+    border-radius: 50px;
+    color: white;
+    background-color: #0796D6;
+    margin-left: 30px;
+    margin-top: 50px;
+}
